@@ -1,7 +1,18 @@
 # Lecture 1: What is machine learning?
 
-Video: `DAB200 Lecture 1.mp4` (18 min)
+There are no notebooks associated with Lecture 1. 
 
-- `Lecture_01_slides.pdf`: pages 1-9 and the image-credits page of the original *Slides - Lectures 1 and 2.pdf* (Week 1).
-
-Reading: textbook Chapter 1, "Welcome!"
+Image credits
+• amazon.ca
+• tesla.com
+• bostondynamics.com
+• apple.com
+• CBC.ca
+• store.google.com
+• frontiersin.org
+• pcworld.com
+• gettingready4baby.org
+• berkeley.edu
+• theconversation.com
+• nature.com
+• wikipedia.com
