@@ -26,7 +26,7 @@ By the end of the course students can:
 
 ## Textbook
 
-The course follows **[The Mechanics of Machine Learning](https://mlbook.explained.ai/)** by Terence Parr and Jeremy Howard. It is free to read online. See [Textbook/](Textbook) for details and [Data/](Data) for the datasets used.
+The course follows **[The Mechanics of Machine Learning](https://mlbook.explained.ai/)** by Terence Parr and Jeremy Howard. It is free to read online. See [Data/](Data) for the datasets used.
 
 ## License
 
